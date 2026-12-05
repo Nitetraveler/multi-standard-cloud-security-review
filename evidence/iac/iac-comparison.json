@@ -1,0 +1,48 @@
+{
+  "author": "Tariq Hussain",
+  "before": {
+    "checkov": {
+      "passed": 13,
+      "failed": 36,
+      "skipped": 0
+    },
+    "trivy": {
+      "failed": 22,
+      "severity": {
+        "HIGH": 10,
+        "LOW": 7,
+        "MEDIUM": 4,
+        "CRITICAL": 1
+      }
+    },
+    "kics": {
+      "HIGH": 12,
+      "INFO": 10,
+      "LOW": 2,
+      "MEDIUM": 4,
+      "TRACE": 0
+    },
+    "conftest_violations": 11
+  },
+  "after": {
+    "checkov": {
+      "passed": 48,
+      "failed": 5,
+      "skipped": 2
+    },
+    "trivy": {
+      "failed": 2,
+      "severity": {
+        "LOW": 2
+      }
+    },
+    "kics": {
+      "HIGH": 0,
+      "INFO": 6,
+      "LOW": 1,
+      "MEDIUM": 2,
+      "TRACE": 0
+    },
+    "conftest_violations": 0
+  }
+}

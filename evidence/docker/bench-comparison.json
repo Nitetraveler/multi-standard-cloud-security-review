@@ -1,0 +1,32 @@
+{
+  "author": "Tariq Hussain",
+  "benchmark": "CIS Docker",
+  "before": {
+    "WARN": 31,
+    "INFO": 30,
+    "PASS": 47,
+    "NOTE": 9
+  },
+  "after": {
+    "WARN": 21,
+    "INFO": 27,
+    "PASS": 60,
+    "NOTE": 9
+  },
+  "warnings_reduced": 10,
+  "warning_reduction_percent": 32.26,
+  "remediated_controls": [
+    "Ensure Userland Proxy is Disabled (Scored)",
+    "Ensure live restore is enabled (Scored)",
+    "Ensure that CPU priority is set appropriately on containers (Automated)",
+    "Ensure that a user for the container has been created (Automated)",
+    "Ensure that container health is checked at runtime (Automated)",
+    "Ensure that privileged containers are not used (Automated)",
+    "Ensure that the PIDs cgroup limit is used (Automated)",
+    "Ensure that the container is restricted from acquiring additional privileges (Automated)",
+    "Ensure that the container's root filesystem is mounted as read only (Automated)",
+    "Ensure that the memory usage for containers is limited (Automated)",
+    "Ensure that, if applicable, an AppArmor Profile is enabled (Automated)"
+  ],
+  "regressed_controls": []
+}

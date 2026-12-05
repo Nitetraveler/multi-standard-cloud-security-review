@@ -1,0 +1,7 @@
+PASS: Identical reports accepted (exit 0)
+PASS: Improved report accepted (exit 0)
+PASS: Increased failure count rejected (exit 1)
+PASS: Regression rejected despite net improvement (exit 1)
+PASS: Incompatible theme sets rejected (exit 2)
+PASS: Invalid failure count rejected (exit 2)
+ALL SIX COMPARE TESTS PASSED

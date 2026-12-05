@@ -1,0 +1,11 @@
+PASS: sshd_disable_root_login -> privileged-access
+PASS: CKV_AWS_16 -> encryption
+PASS: CKV_AWS_24 -> network-exposure
+PASS: 1.2.16 -> logging-monitoring
+PASS: org-policy -> secrets-management
+PASS: X-1 -> unmapped
+PASS: theme_status(0, 0) -> No evidence
+PASS: theme_status(5, 0) -> Compliant
+PASS: theme_status(0, 3) -> Gap
+PASS: theme_status(5, 3) -> Partial
+ALL 10 TESTS PASSED

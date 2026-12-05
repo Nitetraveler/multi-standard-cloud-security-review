@@ -1,0 +1,41 @@
+== Task 1: Host ==
+PASS  oscap before/after results exist
+PASS  sshd PermitRootLogin no
+PASS  sysctl send_redirects=0
+PASS  oscap failures reduced
+PASS  lynis index not lower after
+== Task 2: Docker ==
+PASS  daemon.json icc=false live-restore=true
+PASS  docker-bench before/after JSON
+PASS  app-hardened read-only, non-privileged
+PASS  app-hardened responds 200
+PASS  legacy-app removed
+== Task 3/4: Kubernetes ==
+PASS  kind cluster cloudsec exists
+PASS  kube-bench totals present
+PASS  kubescape cluster report
+PASS  payments enforces restricted PSS
+PASS  payments-web 2 ready replicas
+PASS  PSA denial captured
+== Task 5/6/7: IaC and policy ==
+PASS  terraform validate
+PASS  conftest unit tests pass
+PASS  baseline plan violates org policy
+PASS  remediated plan satisfies org policy
+PASS  checkov CKV_AWS_24 remediated
+PASS  checkov CKV_AWS_16 remediated
+PASS  checkov CKV_AWS_17 remediated
+PASS  checkov CKV_AWS_3 remediated
+PASS  checkov CKV_AWS_62 remediated
+PASS  checkov CKV2_AWS_6 remediated
+FAIL  checkov suppressions justified
+PASS  kics after has no HIGH
+PASS  risk register present
+== Task 8: Report ==
+PASS  report TODOs implemented
+PASS  secrets-management theme added
+PASS  control matrix generated
+PASS  summary has >=8 sources
+PASS  evidence committed to git
+
+Result: 33 passed, 1 failed

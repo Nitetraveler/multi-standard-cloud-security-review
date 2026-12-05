@@ -1,0 +1,212 @@
+[
+  {
+    "number": 1,
+    "file": "portfolio/architecture/01-assessment-architecture.png",
+    "title": "Multi-Standard Assessment Architecture",
+    "source": "Lab implementation and scanner evidence",
+    "bytes": 126232
+  },
+  {
+    "number": 2,
+    "file": "portfolio/architecture/02-host-hardening.png",
+    "title": "Host Hardening Workflow",
+    "source": "evidence/host/host-comparison.json",
+    "bytes": 105899
+  },
+  {
+    "number": 3,
+    "file": "portfolio/architecture/03-container-security.png",
+    "title": "Container Security Architecture",
+    "source": "Dockerfiles, runtime inspection and image scans",
+    "bytes": 101357
+  },
+  {
+    "number": 4,
+    "file": "portfolio/architecture/04-kubernetes-security.png",
+    "title": "Kubernetes Workload Security",
+    "source": "k8s/payments-app.yaml",
+    "bytes": 130015
+  },
+  {
+    "number": 5,
+    "file": "portfolio/architecture/05-terraform-security.png",
+    "title": "Infrastructure as Code Assurance",
+    "source": "iac/terraform and evidence/iac",
+    "bytes": 130816
+  },
+  {
+    "number": 6,
+    "file": "portfolio/architecture/06-policy-as-code.png",
+    "title": "Policy-as-Code Enforcement",
+    "source": "policy/terraform and policy/k8s",
+    "bytes": 114544
+  },
+  {
+    "number": 7,
+    "file": "portfolio/architecture/07-reporting-pipeline.png",
+    "title": "Compliance Evidence Pipeline",
+    "source": "scripts/build_report.py and scripts/mapping.json",
+    "bytes": 134829
+  },
+  {
+    "number": 8,
+    "file": "portfolio/architecture/08-audit-architecture.png",
+    "title": "Kubernetes Audit Architecture",
+    "source": "k8s/audit-policy.yaml and challenge evidence",
+    "bytes": 139290
+  },
+  {
+    "number": 9,
+    "file": "portfolio/analytics/09-openscap-comparison.png",
+    "title": "OpenSCAP Host Assessment",
+    "source": "evidence/host/host-comparison.json",
+    "bytes": 93203
+  },
+  {
+    "number": 10,
+    "file": "portfolio/analytics/10-lynis-comparison.png",
+    "title": "Lynis Host Hardening",
+    "source": "evidence/host/host-comparison.json",
+    "bytes": 89106
+  },
+  {
+    "number": 11,
+    "file": "portfolio/analytics/11-docker-cis.png",
+    "title": "Docker CIS Benchmark",
+    "source": "evidence/docker/bench-comparison.json",
+    "bytes": 86980
+  },
+  {
+    "number": 12,
+    "file": "portfolio/analytics/12-image-vulnerabilities.png",
+    "title": "Container Image Vulnerability Reduction",
+    "source": "evidence/docker/image-comparison.json",
+    "bytes": 92977
+  },
+  {
+    "number": 13,
+    "file": "portfolio/analytics/13-kubernetes-cis.png",
+    "title": "Kubernetes CIS Benchmark Comparison",
+    "source": "evidence/k8s/audit-benchmark-comparison.json",
+    "bytes": 94632
+  },
+  {
+    "number": 14,
+    "file": "portfolio/analytics/14-kubescape-manifests.png",
+    "title": "Kubernetes Manifest Compliance",
+    "source": "evidence/k8s/manifest-comparison.json",
+    "bytes": 89511
+  },
+  {
+    "number": 15,
+    "file": "portfolio/analytics/15-iac-scanner-comparison.png",
+    "title": "Infrastructure Security Findings",
+    "source": "evidence/iac/iac-comparison.json",
+    "bytes": 93556
+  },
+  {
+    "number": 16,
+    "file": "portfolio/analytics/16-checkov-results.png",
+    "title": "Checkov Assessment Outcomes",
+    "source": "evidence/iac/iac-comparison.json",
+    "bytes": 86158
+  },
+  {
+    "number": 17,
+    "file": "portfolio/security/17-host-controls.png",
+    "title": "Host Security Control Assurance",
+    "source": "Host configuration and comparison evidence",
+    "bytes": 137857
+  },
+  {
+    "number": 18,
+    "file": "portfolio/security/18-container-controls.png",
+    "title": "Container Runtime Assurance",
+    "source": "evidence/docker/app-hardened-inspect.json",
+    "bytes": 139535
+  },
+  {
+    "number": 19,
+    "file": "portfolio/security/19-workload-controls.png",
+    "title": "Kubernetes Workload Assurance",
+    "source": "Kubernetes deployment and PSA evidence",
+    "bytes": 143437
+  },
+  {
+    "number": 20,
+    "file": "portfolio/security/20-policy-enforcement.png",
+    "title": "Organizational Policy Enforcement",
+    "source": "Policy baseline and IaC comparison JSON",
+    "bytes": 81249
+  },
+  {
+    "number": 21,
+    "file": "portfolio/security/21-audit-controls.png",
+    "title": "Audit Logging Control Assurance",
+    "source": "Audit API server manifest and Secret probe evidence",
+    "bytes": 133709
+  },
+  {
+    "number": 22,
+    "file": "portfolio/security/22-risk-management.png",
+    "title": "Residual Risk and Exception Management",
+    "source": "evidence/iac/risk-register.md",
+    "bytes": 144434
+  },
+  {
+    "number": 23,
+    "file": "portfolio/security/23-theme-regression.png",
+    "title": "Control Theme Regression Gate",
+    "source": "Audit comparison summary JSON files",
+    "bytes": 116891
+  },
+  {
+    "number": 24,
+    "file": "portfolio/security/24-regression-testing.png",
+    "title": "Automated Regression Detection",
+    "source": "evidence/report/compare-unit-tests.txt",
+    "bytes": 110325
+  },
+  {
+    "number": 25,
+    "file": "portfolio/summary/25-executive-dashboard.png",
+    "title": "Executive Security Dashboard",
+    "source": "Verified comparison and challenge evidence",
+    "bytes": 141618
+  },
+  {
+    "number": 26,
+    "file": "portfolio/summary/26-remediation-effectiveness.png",
+    "title": "Remediation Effectiveness",
+    "source": "Host, Docker, Kubernetes and IaC comparison JSON",
+    "bytes": 127594
+  },
+  {
+    "number": 27,
+    "file": "portfolio/summary/27-classification-coverage.png",
+    "title": "Compliance Mapping Coverage",
+    "source": "evidence/report/classification-comparison.json",
+    "bytes": 128350
+  },
+  {
+    "number": 28,
+    "file": "portfolio/summary/28-evidence-distribution.png",
+    "title": "Evidence Source Distribution",
+    "source": "evidence/report/findings.csv",
+    "bytes": 105459
+  },
+  {
+    "number": 29,
+    "file": "portfolio/summary/29-challenge-results.png",
+    "title": "Challenge Completion Dashboard",
+    "source": "Audit benchmark and challenge validation JSON",
+    "bytes": 121386
+  },
+  {
+    "number": 30,
+    "file": "portfolio/summary/30-project-deliverables.png",
+    "title": "Project Delivery and Assurance",
+    "source": "Final validation and consolidated summary",
+    "bytes": 134336
+  }
+]

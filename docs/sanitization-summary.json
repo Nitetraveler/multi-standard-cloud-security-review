@@ -1,0 +1,13 @@
+{
+  "modified_files": [
+    "docs/environment-deviation.md",
+    "iac/baseline/main.tf",
+    "k8s/kind-audit.yaml",
+    "k8s/legacy-app.yaml",
+    "lab.sh"
+  ],
+  "modified_file_count": 5,
+  "synthetic_passwords_replaced": true,
+  "environment_hostnames_anonymized": true,
+  "original_master_modified": false
+}

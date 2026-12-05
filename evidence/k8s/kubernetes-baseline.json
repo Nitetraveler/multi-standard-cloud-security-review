@@ -1,0 +1,15 @@
+{
+  "author": "Tariq Hussain",
+  "cluster": "cloudsec",
+  "kubernetes_version": "v1.29.4",
+  "cis_benchmark": "cis-1.8",
+  "cis_totals": {
+    "total_pass": 60,
+    "total_fail": 11,
+    "total_warn": 59,
+    "total_info": 0
+  },
+  "framework": "NSA/CISA",
+  "live_cluster_compliance_score": 67.12425,
+  "legacy_manifest_compliance_score": 45
+}

@@ -1,0 +1,90 @@
+{
+  "author": "Tariq Hussain",
+  "benchmark": "CIS Kubernetes 1.8",
+  "scanner": "kube-bench v0.8.0",
+  "before": {
+    "PASS": 60,
+    "WARN": 59,
+    "FAIL": 11
+  },
+  "after": {
+    "PASS": 66,
+    "WARN": 58,
+    "FAIL": 6
+  },
+  "failures_reduced": 5,
+  "failure_reduction_percent": 45.45,
+  "targeted_controls_passed": 5,
+  "changed_controls": [
+    {
+      "id": "1.2.16",
+      "description": "Ensure that the --profiling argument is set to false (Automated)",
+      "before": "FAIL",
+      "after": "PASS"
+    },
+    {
+      "id": "1.2.17",
+      "description": "Ensure that the --audit-log-path argument is set (Automated)",
+      "before": "FAIL",
+      "after": "PASS"
+    },
+    {
+      "id": "1.2.18",
+      "description": "Ensure that the --audit-log-maxage argument is set to 30 or as appropriate (Automated)",
+      "before": "FAIL",
+      "after": "PASS"
+    },
+    {
+      "id": "1.2.19",
+      "description": "Ensure that the --audit-log-maxbackup argument is set to 10 or as appropriate (Automated)",
+      "before": "FAIL",
+      "after": "PASS"
+    },
+    {
+      "id": "1.2.20",
+      "description": "Ensure that the --audit-log-maxsize argument is set to 100 or as appropriate (Automated)",
+      "before": "FAIL",
+      "after": "PASS"
+    },
+    {
+      "id": "3.2.1",
+      "description": "Ensure that a minimal audit policy is created (Manual)",
+      "before": "WARN",
+      "after": "PASS"
+    }
+  ],
+  "regressions": [],
+  "remaining_failures": [
+    {
+      "id": "1.1.12",
+      "description": "Ensure that the etcd data directory ownership is set to etcd:etcd (Automated)"
+    },
+    {
+      "id": "1.2.5",
+      "description": "Ensure that the --kubelet-certificate-authority argument is set as appropriate (Automated)"
+    },
+    {
+      "id": "1.3.2",
+      "description": "Ensure that the --profiling argument is set to false (Automated)"
+    },
+    {
+      "id": "1.4.1",
+      "description": "Ensure that the --profiling argument is set to false (Automated)"
+    },
+    {
+      "id": "4.1.1",
+      "description": "Ensure that the kubelet service file permissions are set to 600 or more restrictive (Automated)"
+    },
+    {
+      "id": "4.1.9",
+      "description": "If the kubelet config.yaml configuration file is being used validate permissions set to 600 or more restrictive (Automated)"
+    }
+  ],
+  "nist": [
+    "AU-2",
+    "AU-12"
+  ],
+  "ccm": [
+    "LOG-08"
+  ]
+}

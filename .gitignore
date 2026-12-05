@@ -1,0 +1,10 @@
+tools/
+.tfdata/
+*.binary
+__pycache__/
+*.pyc
+*.tfstate
+*.tfstate.*
+.env
+*.pem
+*.key

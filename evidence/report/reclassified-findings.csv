@@ -1,0 +1,2 @@
+source,layer,id,title,severity,status,theme
+openscap,host,file_at_allow_exists,Ensure that /etc/at.allow exists,medium,FAIL,secure-configuration

@@ -1,0 +1,12 @@
+Theme                     Before   After   Delta
+------------------------------------------------
+encryption                     1       1      +0
+logging-monitoring            44      40      -4
+network-exposure              13      13      +0
+privileged-access             11      11      +0
+resilience                     0       0      +0
+secrets-management            37      37      +0
+secure-configuration          96      95      -1
+unmapped                      40      40      +0
+vulnerability-mgmt             6       6      +0
+PASS: No theme failure count increased

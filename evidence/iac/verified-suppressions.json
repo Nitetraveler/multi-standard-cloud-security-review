@@ -1,0 +1,14 @@
+[
+  {
+    "check_id": "CKV2_AWS_62",
+    "resource": "aws_s3_bucket.logs",
+    "result": "SKIPPED",
+    "justification": "Event notifications not required for log bucket - RISK-005 accepted by CISO"
+  },
+  {
+    "check_id": "CKV_AWS_144",
+    "resource": "aws_s3_bucket.logs",
+    "result": "SKIPPED",
+    "justification": "Cross-region replication not required for lab log data - RISK-004 accepted by CISO"
+  }
+]

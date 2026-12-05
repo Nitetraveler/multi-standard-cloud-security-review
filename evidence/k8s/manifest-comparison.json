@@ -1,0 +1,118 @@
+{
+  "author": "Tariq Hussain",
+  "framework": "NSA/CISA",
+  "legacy_compliance_score": 45,
+  "hardened_compliance_score": 100,
+  "improvement_percentage_points": 55,
+  "legacy_control_status": {
+    "passed": 9,
+    "failed": 11
+  },
+  "hardened_control_status": {
+    "passed": 20
+  },
+  "remediated_controls": [
+    {
+      "id": "C-0012",
+      "name": "Applications credentials in configuration files"
+    },
+    {
+      "id": "C-0013",
+      "name": "Non-root containers"
+    },
+    {
+      "id": "C-0016",
+      "name": "Allow privilege escalation"
+    },
+    {
+      "id": "C-0017",
+      "name": "Immutable container filesystem"
+    },
+    {
+      "id": "C-0030",
+      "name": "Ingress and Egress blocked"
+    },
+    {
+      "id": "C-0034",
+      "name": "Automatic mapping of service account"
+    },
+    {
+      "id": "C-0054",
+      "name": "Cluster internal networking"
+    },
+    {
+      "id": "C-0055",
+      "name": "Linux hardening"
+    },
+    {
+      "id": "C-0057",
+      "name": "Privileged container"
+    },
+    {
+      "id": "C-0270",
+      "name": "Ensure CPU limits are set"
+    },
+    {
+      "id": "C-0271",
+      "name": "Ensure memory limits are set"
+    }
+  ],
+  "legacy_privileged_control": {
+    "statusInfo": {
+      "status": "failed"
+    },
+    "controlID": "C-0057",
+    "name": "Privileged container",
+    "status": "failed",
+    "resourceIDs": {},
+    "ResourceCounters": {
+      "passedResources": 0,
+      "failedResources": 1,
+      "skippedResources": 0,
+      "excludedResources": 0
+    },
+    "subStatusCounters": {
+      "ignoredResources": 0
+    },
+    "score": 100,
+    "complianceScore": 0,
+    "scoreFactor": 8,
+    "category": {
+      "name": "Workload",
+      "id": "Cat-5",
+      "subCategory": {
+        "name": "Node escape",
+        "id": "Cat-9"
+      }
+    }
+  },
+  "hardened_privileged_control": {
+    "statusInfo": {
+      "status": "passed"
+    },
+    "controlID": "C-0057",
+    "name": "Privileged container",
+    "status": "passed",
+    "resourceIDs": {},
+    "ResourceCounters": {
+      "passedResources": 1,
+      "failedResources": 0,
+      "skippedResources": 0,
+      "excludedResources": 0
+    },
+    "subStatusCounters": {
+      "ignoredResources": 0
+    },
+    "score": 0,
+    "complianceScore": 100,
+    "scoreFactor": 8,
+    "category": {
+      "name": "Workload",
+      "id": "Cat-5",
+      "subCategory": {
+        "name": "Node escape",
+        "id": "Cat-9"
+      }
+    }
+  }
+}

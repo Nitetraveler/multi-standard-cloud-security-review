@@ -1,0 +1,43 @@
+{
+  "author": "Tariq Hussain",
+  "benchmark": "CIS Ubuntu 24.04 Level 1 Server",
+  "scap_before": {
+    "total": 648,
+    "pass": 227,
+    "fail": 140,
+    "notapplicable": 41,
+    "notselected": 240,
+    "pass_rate_percent": 61.85
+  },
+  "scap_after": {
+    "total": 648,
+    "pass": 234,
+    "fail": 133,
+    "notapplicable": 41,
+    "notselected": 240,
+    "pass_rate_percent": 63.76
+  },
+  "lynis_before": {
+    "hardening_index": 59,
+    "warnings": 1,
+    "suggestions": 48
+  },
+  "lynis_after": {
+    "hardening_index": 60,
+    "warnings": 1,
+    "suggestions": 48
+  },
+  "failed_rules_reduced": 7,
+  "pass_rate_improvement_percentage_points": 1.91,
+  "lynis_index_improvement": 1,
+  "remediated_rules": [
+    "xccdf_org.ssgproject.content_rule_sshd_disable_root_login",
+    "xccdf_org.ssgproject.content_rule_sshd_set_max_auth_tries",
+    "xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_send_redirects",
+    "xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_accept_redirects",
+    "xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_send_redirects",
+    "xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_redirects",
+    "xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_redirects"
+  ],
+  "regressed_rules": []
+}

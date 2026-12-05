@@ -1,0 +1,21 @@
+{
+  "author": "Tariq Hussain",
+  "total_findings": 655,
+  "unmapped_before": 93,
+  "unmapped_after": 92,
+  "newly_classified": 1,
+  "coverage_before_percent": 85.8,
+  "coverage_after_percent": 85.95,
+  "pass_fail_totals_preserved": true,
+  "reclassified_findings": [
+    {
+      "source": "openscap",
+      "layer": "host",
+      "id": "file_at_allow_exists",
+      "title": "Ensure that /etc/at.allow exists",
+      "severity": "medium",
+      "status": "FAIL",
+      "theme": "secure-configuration"
+    }
+  ]
+}

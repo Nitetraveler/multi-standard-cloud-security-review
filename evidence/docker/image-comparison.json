@@ -1,0 +1,17 @@
+{
+  "author": "Tariq Hussain",
+  "legacy_image": "nginx:1.21",
+  "hardened_image": "nginxinc/nginx-unprivileged:1.27-alpine",
+  "legacy": {
+    "HIGH": 305,
+    "CRITICAL": 31,
+    "total": 336
+  },
+  "hardened": {
+    "HIGH": 75,
+    "CRITICAL": 3,
+    "total": 78
+  },
+  "finding_reduction": 258,
+  "reduction_percent": 76.79
+}

@@ -1,0 +1,11 @@
+--- scripts/validate_lab.sh	2026-12-05 08:41:06.417606220 +0000
++++ scripts/validate_lab_compatible.sh	2026-12-05 08:42:06.311730589 +0000
+@@ -33,7 +33,7 @@
+ for id in CKV_AWS_24 CKV_AWS_16 CKV_AWS_17 CKV_AWS_3 CKV_AWS_62 CKV2_AWS_6; do
+   check "checkov $id remediated" "! jq -r '.results.failed_checks[].check_id' evidence/iac/checkov-after.json | grep -qx $id"
+ done
+-check "checkov suppressions justified" "test \$(jq '[.results.skipped_checks[]|select(.suppress_comment|test(\"RISK-\"))]|length' evidence/iac/checkov-after.json) -ge 2"
++check "checkov suppressions justified" "test \$(jq '[.results.skipped_checks[]|select((.suppress_comment // .check_result.suppress_comment // \"\")|test(\"RISK-\"))]|length' evidence/iac/checkov-after.json) -ge 2"
+ check "kics after has no HIGH" "test \$(jq '.severity_counters.HIGH' evidence/iac/kics-after.json) -eq 0"
+ check "risk register present" "grep -q 'RISK-001' evidence/iac/risk-register.md"
+ 

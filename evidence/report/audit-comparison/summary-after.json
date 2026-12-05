@@ -1,0 +1,54 @@
+{
+  "author": "Tariq Hussain",
+  "scenario": "Audit-enabled kube-bench evidence substitution",
+  "total_findings": 656,
+  "evidence_sources": 9,
+  "themes": {
+    "secrets-management": {
+      "pass": 17,
+      "fail": 37,
+      "status": "Partial"
+    },
+    "privileged-access": {
+      "pass": 50,
+      "fail": 11,
+      "status": "Partial"
+    },
+    "encryption": {
+      "pass": 28,
+      "fail": 1,
+      "status": "Partial"
+    },
+    "network-exposure": {
+      "pass": 33,
+      "fail": 13,
+      "status": "Partial"
+    },
+    "logging-monitoring": {
+      "pass": 65,
+      "fail": 40,
+      "status": "Partial"
+    },
+    "resilience": {
+      "pass": 19,
+      "fail": 0,
+      "status": "Compliant"
+    },
+    "vulnerability-mgmt": {
+      "pass": 4,
+      "fail": 6,
+      "status": "Partial"
+    },
+    "secure-configuration": {
+      "pass": 145,
+      "fail": 95,
+      "status": "Partial"
+    },
+    "unmapped": {
+      "pass": 52,
+      "fail": 40,
+      "status": "Partial"
+    }
+  },
+  "limitations": "Only kube-bench evidence was replaced. Other assessment evidence remains unchanged. This is a controlled comparison, not a complete reassessment of the audit cluster."
+}

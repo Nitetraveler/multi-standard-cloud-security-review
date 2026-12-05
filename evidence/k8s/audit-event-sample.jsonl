@@ -1,0 +1,10 @@
+{"verb":"get","stage":"RequestReceived","level":"Metadata","resource":"pods"}
+{"verb":"get","stage":"ResponseComplete","level":"Metadata","resource":"pods"}
+{"verb":"patch","stage":"RequestReceived","level":"Metadata","resource":"pods"}
+{"verb":"patch","stage":"ResponseComplete","level":"Metadata","resource":"pods"}
+{"verb":"get","stage":"RequestReceived","level":"Metadata","resource":"leases"}
+{"verb":"get","stage":"ResponseComplete","level":"Metadata","resource":"leases"}
+{"verb":"update","stage":"RequestReceived","level":"Metadata","resource":"leases"}
+{"verb":"update","stage":"ResponseComplete","level":"Metadata","resource":"leases"}
+{"verb":"get","stage":"RequestReceived","level":"Metadata","resource":"nodes"}
+{"verb":"get","stage":"ResponseComplete","level":"Metadata","resource":"nodes"}

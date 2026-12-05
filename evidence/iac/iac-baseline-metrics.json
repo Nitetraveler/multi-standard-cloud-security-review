@@ -1,0 +1,26 @@
+{
+  "author": "Tariq Hussain",
+  "stage": "insecure-baseline",
+  "planned_resources": 6,
+  "checkov": {
+    "passed": 13,
+    "failed": 36,
+    "skipped": 0
+  },
+  "trivy": {
+    "total_failed": 22,
+    "severity": {
+      "HIGH": 10,
+      "LOW": 7,
+      "MEDIUM": 4,
+      "CRITICAL": 1
+    }
+  },
+  "kics": {
+    "HIGH": 12,
+    "INFO": 10,
+    "LOW": 2,
+    "MEDIUM": 4,
+    "TRACE": 0
+  }
+}

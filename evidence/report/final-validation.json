@@ -1,0 +1,19 @@
+{
+  "author": "Tariq Hussain",
+  "original_validator": {
+    "passed": 33,
+    "failed": 1,
+    "limitation": "Checkov suppression-comment JSON schema"
+  },
+  "compatible_validator": {
+    "passed": 34,
+    "failed": 0
+  },
+  "challenge": {
+    "passed": 10,
+    "failed": 0
+  },
+  "portfolio_graphics": 30,
+  "original_validator_preserved": true,
+  "technical_acceptance": "PASS"
+}

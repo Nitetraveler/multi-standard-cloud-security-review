@@ -1,0 +1,20 @@
+{
+  "author": "Tariq Hussain",
+  "challenge": "Kubernetes audit logging and regression detection",
+  "passed": 10,
+  "failed": 0,
+  "checks": {
+    "Five targeted CIS controls passed": "PASS",
+    "CIS failures reduced from 11 to 6": "PASS",
+    "No benchmark regressions": "PASS",
+    "Live Secret audit events captured": "PASS",
+    "Secret metadata-only logging": "PASS",
+    "Secret request and response bodies absent": "PASS",
+    "Secret create/get/delete coverage": "PASS",
+    "Six compare tests passed": "PASS",
+    "Actual regression gate passed": "PASS",
+    "Both Kubernetes clusters preserved": "PASS"
+  },
+  "cis_failure_reduction_percent": 45.45,
+  "status": "COMPLETED"
+}
